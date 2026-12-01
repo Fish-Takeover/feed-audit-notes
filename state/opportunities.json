@@ -1,0 +1,165 @@
+{
+ "updated": "2026-12-01T18:23:25.730Z",
+ "opportunities": [
+  {
+   "niche": "sitemap generator",
+   "score": 89,
+   "totalUsersTop10": 66349,
+   "medianUsers": 765,
+   "provenActors": 7,
+   "smallActors": 3,
+   "ppeShare": "9/10",
+   "leaders": [
+    "apify/screenshot-url",
+    "braveleads/leads-finder-linkedin-apollo-leads-generator",
+    "epctex/traffic-generator"
+   ]
+  },
+  {
+   "niche": "price monitor",
+   "score": 79,
+   "totalUsersTop10": 5775,
+   "medianUsers": 374,
+   "provenActors": 3,
+   "smallActors": 3,
+   "ppeShare": "10/10",
+   "leaders": [
+    "vittuhy/google-travel-hotel-prices",
+    "fascinating_lentil/amazon-scraper",
+    "vaunted/iherb-scraper"
+   ]
+  },
+  {
+   "niche": "feed validator",
+   "score": 75,
+   "totalUsersTop10": 24713,
+   "medianUsers": 1261,
+   "provenActors": 8,
+   "smallActors": 0,
+   "ppeShare": "10/10",
+   "leaders": [
+    "bounceverify/bounceverify-email-verifier",
+    "michael.g/email-verifier-validator",
+    "vero-api/whatsapp-number-checker"
+   ]
+  },
+  {
+   "niche": "schema markup",
+   "score": 75,
+   "totalUsersTop10": 1491,
+   "medianUsers": 64,
+   "provenActors": 1,
+   "smallActors": 5,
+   "ppeShare": "9/10",
+   "leaders": [
+    "smart-digital/complete-seo-audit-tool",
+    "autofacts/metadata-scraper",
+    "maximedupre/schema-markup-validator"
+   ]
+  },
+  {
+   "niche": "email verifier",
+   "score": 73,
+   "totalUsersTop10": 18417,
+   "medianUsers": 1139,
+   "provenActors": 6,
+   "smallActors": 0,
+   "ppeShare": "10/10",
+   "leaders": [
+    "bounceverify/bounceverify-email-verifier",
+    "michael.g/email-verifier-validator",
+    "blessiticus/email-verifier-pro"
+   ]
+  },
+  {
+   "niche": "broken link checker",
+   "score": 73,
+   "totalUsersTop10": 7812,
+   "medianUsers": 150,
+   "provenActors": 3,
+   "smallActors": 2,
+   "ppeShare": "10/10",
+   "leaders": [
+    "khadinakbar/broken-link-checker",
+    "parseforge/broken-link-checker",
+    "logiover/bulk-url-status-checker"
+   ]
+  },
+  {
+   "niche": "seo audit",
+   "score": 70,
+   "totalUsersTop10": 7012,
+   "medianUsers": 239,
+   "provenActors": 3,
+   "smallActors": 1,
+   "ppeShare": "10/10",
+   "leaders": [
+    "smart-digital/complete-seo-audit-tool",
+    "pro100chok/semrush-scraper",
+    "logiover/website-seo-audit-crawler"
+   ]
+  },
+  {
+   "niche": "contact extractor",
+   "score": 70,
+   "totalUsersTop10": 8405,
+   "medianUsers": 860,
+   "provenActors": 6,
+   "smallActors": 0,
+   "ppeShare": "10/10",
+   "leaders": [
+    "betterdevsscrape/contact-details-extractor",
+    "delicious_zebu/contact-info-scraper-pay-per-result",
+    "leadsbrary/google-maps-email-extractor"
+   ]
+  },
+  {
+   "niche": "domain whois",
+   "score": 64,
+   "totalUsersTop10": 4555,
+   "medianUsers": 292,
+   "provenActors": 2,
+   "smallActors": 0,
+   "ppeShare": "9/10",
+   "leaders": [
+    "santamaria-automations/domain-whois-dns",
+    "automation-lab/domain-availability-checker",
+    "pro100chok/similarweb-scraper"
+   ]
+  },
+  {
+   "niche": "json csv converter",
+   "score": 55,
+   "totalUsersTop10": 183,
+   "medianUsers": 3,
+   "provenActors": 0,
+   "smallActors": 9,
+   "ppeShare": "7/10",
+   "leaders": [
+    "web.harvester/excel-to-csv",
+    "parsebird/x-twitter-article-markdown",
+    "eloquent_mountain/json-to-csv-converter"
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "rank": 1,
+   "niche": "sitemap generator",
+   "action": "content_and_existing_actor",
+   "why": "score 89/100, 7 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+  },
+  {
+   "rank": 2,
+   "niche": "price monitor",
+   "action": "content_and_existing_actor",
+   "why": "score 79/100, 3 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+  },
+  {
+   "rank": 3,
+   "niche": "feed validator",
+   "action": "content_and_existing_actor",
+   "why": "score 75/100, 8 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+  }
+ ]
+}
