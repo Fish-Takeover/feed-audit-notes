@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Google Merchant Center: Product disapproved? How to find and fix feed errors fast</title><meta name="description" content="The 8 most common reasons Google Merchant Center disapproves products, and how to check a whole feed quickly."><link rel="canonical" href="https://fish-takeover.github.io/feed-audit-notes/google-merchant-center-product-disapproved/"><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}a{color:#0b5fff}h1{line-height:1.2}</style></head><body><p><a href="https://fish-takeover.github.io/feed-audit-notes/">Feed Audit Notes</a></p><h1>Google Merchant Center: Product disapproved? How to find and fix feed errors fast</h1><p>If Google Merchant Center disapproves your products, the cause is almost always one of a short list of feed problems. Here is how to find them in minutes, before you re-upload your feed.</p>
+<h2>The 8 most common reasons for disapproval</h2>
+<ol>
+<li><strong>Missing required attributes.</strong> Every product needs id, title, description, link, image_link, price and availability. One empty field is enough to reject the item.</li>
+<li><strong>Wrong price format.</strong> Use a number and an ISO currency code, for example `12.99 EUR`. Symbols like "€12,99" are rejected.</li>
+<li><strong>Titles over 150 characters.</strong> Google truncates or rejects them. Keep titles clear and under the limit.</li>
+<li><strong>Promotional text in titles.</strong> "Free shipping", "-30%" or "SALE" in the title violates the editorial policy. Put promotions in the dedicated attributes.</li>
+<li><strong>ALL CAPS titles.</strong> They are flagged as low quality.</li>
+<li><strong>Descriptions that are too short, or contain HTML.</strong> Plain text of at least a few full sentences performs best.</li>
+<li><strong>Broken or non-HTTPS image links.</strong> If the image returns an error or is not an image, the product is disapproved.</li>
+<li><strong>Duplicate IDs.</strong> Two products with the same id overwrite each other.</li>
+</ol>
+<h2>How to check a whole feed quickly</h2>
+<p>Checking thousands of rows by hand is unrealistic. Export your feed as CSV or TSV, host it at a public URL, and run it through a feed checker. The <strong>Product Feed Auditor</strong> Actor on Apify reads the feed and returns one line per product with each problem and its severity. It costs $0.005 per product audited, with no subscription: <a href="https://apify.com/fish_0000/product-feed-auditor">https://apify.com/fish_0000/product-feed-auditor</a></p>
+<h2>After fixing</h2>
+<ol>
+<li>Correct the products in your store or feed tool.</li>
+<li>Re-upload the feed in Merchant Center.</li>
+<li>Check the Diagnostics tab. Approval usually updates within a day.</li>
+</ol>
+<p><em>Disclosure: the author built the Product Feed Auditor Actor.</em></p></body></html>
