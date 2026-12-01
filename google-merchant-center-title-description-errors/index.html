@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product titles and descriptions in Merchant Center: the feed mistakes that quietly cost you visibility</title><meta name="description" content="Seven title and description checks for Google Merchant Center feeds: empty fields, length, promotions, copied text, encoding and duplicate ids."><link rel="canonical" href="https://fish-takeover.github.io/feed-audit-notes/google-merchant-center-title-description-errors/"><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.7;color:#222}a{color:#0b5fff}h1{line-height:1.25}h2{margin-top:2rem}</style></head><body><p><a href="https://fish-takeover.github.io/feed-audit-notes/">Feed Audit Notes</a></p><h1>Product titles and descriptions in Merchant Center: the feed mistakes that quietly cost you visibility</h1><p>A product can be approved and still perform badly because of its title or description. Other times it is disapproved for a reason that looks trivial. These are the text problems I would look for first in a feed.</p>
+<h2>1. Missing or empty fields</h2>
+<p>A blank title or description is the simplest case, and it often comes from an export that skips products with no description in the shop. Sort the feed by empty cells before anything else.</p>
+<h2>2. Titles that are too long</h2>
+<p>Google documents a maximum title length of 150 characters, and only the beginning is usually shown. Put the brand, product type and the key attribute (size, colour, model) first, not last.</p>
+<h2>3. Titles written in capitals or with promotions</h2>
+<p>"BEST PRICE!!! FREE SHIPPING" is a typical reason for a text disapproval. Keep the title to a factual description of the product.</p>
+<h2>4. Descriptions copied from the supplier</h2>
+<p>The same paragraph on dozens of shops gives Google little reason to show yours. Rewrite at least the first two sentences for your best-selling products.</p>
+<h2>5. HTML or broken characters</h2>
+<p>Stray tags, "&amp;amp;" and strange symbols show up when a feed is exported with the wrong encoding. Open the file in a plain text editor and look at a few accented words.</p>
+<h2>6. Descriptions too short to be useful</h2>
+<p>One or two words are accepted by the format but do not help a shopper. Google lists a maximum of 5,000 characters, so there is plenty of room for materials, dimensions and use. Check Google's current product data specification for the exact limits, since they can change.</p>
+<h2>7. Duplicate ids hiding behind similar titles</h2>
+<p>Two rows with the same id overwrite each other, and the one you wanted may be the one that disappears. Check that every id is unique.</p>
+<h2>Checking a whole feed</h2>
+<p>Reading titles one by one stops being practical after a few dozen products. The Product Feed Auditor checks every row of a public CSV or TSV feed for missing fields, title and description problems, price format and duplicate ids. It costs $0.005 per audited product, so a 20-product trial is about ten cents. It does not judge whether your wording is good, so points 3 and 4 still need a human read.</p>
+<p><strong>Try it on a sample of your feed:</strong> <a href="https://apify.com/fish_0000/product-feed-auditor">https://apify.com/fish_0000/product-feed-auditor</a></p>
+<p><em>Disclosure: I built this tool and I am the author of this article.</em></p></body></html>
