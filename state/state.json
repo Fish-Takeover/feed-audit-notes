@@ -1,0 +1,34 @@
+{
+ "killSwitch": false,
+ "blockers": {
+  "createActor": {
+   "since": "2026-12-01",
+   "reason": "Apify POST /v2/acts renvoie 500",
+   "retryAfter": null
+  }
+ },
+ "seenExternalUsers": 0,
+ "runs": 1,
+ "history": [
+  {
+   "ts": "2026-12-01T18:23:25.730Z",
+   "ext": 0,
+   "queue": 1,
+   "best": "sitemap generator"
+  }
+ ],
+ "lastBest": "sitemap generator",
+ "lastRun": "2026-12-01T18:23:25.730Z",
+ "lastMetrics": {
+  "externalUsers": 0,
+  "queue": 1,
+  "traffic": {
+   "views": 0,
+   "uniques": 0
+  }
+ },
+ "wakeReasons": [
+  "File d'articles basse: 1",
+  "Premiere analyse de marche: meilleure niche sitemap generator (89)"
+ ]
+}
