@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fish-takeover.github.io/feed-audit-notes/sitemap.xml
