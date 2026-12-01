@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Product images rejected by Google Merchant Center: what to check before you blame the photo</title><meta name="description" content="Seven checks for Google Merchant Center image disapprovals: broken links, wrong content, access, size, overlays, http and reused photos."><link rel="canonical" href="https://fish-takeover.github.io/feed-audit-notes/google-merchant-center-image-rejected/"><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.7;color:#222}a{color:#0b5fff}h1{line-height:1.25}h2{margin-top:2rem}</style></head><body><p><a href="https://fish-takeover.github.io/feed-audit-notes/">Feed Audit Notes</a></p><h1>Product images rejected by Google Merchant Center: what to check before you blame the photo</h1><p>The photo looks great on your site, and Merchant Center still says the image is a problem. This is one of the most confusing disapprovals, because the image you see in your browser is not always the image Google gets.</p>
+<p>Here are the checks I would run, from the most common cause to the least.</p>
+<h2>1. The link returns an error</h2>
+<p>The image address worked when you uploaded it, and now it returns a 404 because the file was renamed, moved or deleted. Open the image_link of a few disapproved products directly. If the browser shows an error, that is your answer.</p>
+<h2>2. The link is not really an image</h2>
+<p>Some servers send back a web page, a login screen or a "hotlinking not allowed" notice instead of the file. The URL looks right and the content is wrong.</p>
+<h2>3. Google cannot reach the file</h2>
+<p>If images are behind a login, blocked by a firewall, or restricted by robots.txt, Google cannot fetch them. Test the link from a private browser window where you are not signed in.</p>
+<h2>4. The file is too small, or in the wrong format</h2>
+<p>Google publishes minimum sizes for images, larger for clothing than for other products, and a list of accepted formats such as JPEG, PNG, GIF, BMP, TIFF and WebP. These limits can change, so check Google's current image requirements before resizing hundreds of files.</p>
+<h2>5. The image carries text, a logo or a promotion</h2>
+<p>Watermarks, "SALE" banners and overlaid text are a common reason for rejection, even when the product page looks normal. A clean photo on a plain background is the safe choice for the main image.</p>
+<h2>6. The link is not secure</h2>
+<p>An image served over http:// on an https site causes warnings, and it is easy to fix with a redirect rule or by updating the feed.</p>
+<h2>7. The same image is used for different products</h2>
+<p>Placeholder pictures, or one generic photo reused across a whole range, can be flagged.</p>
+<h2>Checking this across a whole catalogue</h2>
+<p>Opening links one by one does not scale. A first useful pass is to check, for every row of your feed, that an image_link exists, that it is a valid address, and that it starts with https.</p>
+<p>The Product Feed Auditor does exactly that on a public CSV or TSV feed, and also checks prices, titles, descriptions and duplicate ids. It costs $0.005 per audited product, so a 20-product trial is about ten cents. It does not download each image to check its size or content, so the checks above still apply to the files themselves.</p>
+<p><strong>Try it on a sample of your feed:</strong> <a href="https://apify.com/fish_0000/product-feed-auditor">https://apify.com/fish_0000/product-feed-auditor</a></p>
+<p><em>Disclosure: I built this tool and I am the author of this article.</em></p></body></html>
