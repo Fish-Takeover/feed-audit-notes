@@ -1,0 +1,139 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free product feed checker for Google Merchant Center (runs in your browser)</title><meta name="description" content="Paste a product feed (CSV or TSV) and see missing fields, price, GTIN, title, description and duplicate id problems. Nothing is uploaded."><link rel="canonical" href="https://fish-takeover.github.io/feed-audit-notes/tool/"><style>body{font-family:system-ui,sans-serif;max-width:820px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}a{color:#0b5fff}textarea{width:100%;height:200px;font-family:monospace;font-size:13px}button{padding:.6rem 1.2rem;font-size:1rem;cursor:pointer}table{border-collapse:collapse;width:100%;margin-top:1rem;font-size:14px}td,th{border:1px solid #ddd;padding:6px;text-align:left;vertical-align:top}.error{color:#b00020}.warning{color:#9a6700}.info{color:#555}.box{background:#f4f7ff;padding:1rem;border-radius:8px;margin-top:1.5rem}</style></head><body>
+<p><a href="https://fish-takeover.github.io/feed-audit-notes/">Feed Audit Notes</a></p>
+<h1>Free product feed checker</h1>
+<p>Paste the content of a CSV or TSV product feed, or choose a file. The check runs entirely in your browser: nothing is uploaded or stored. The first row must be the header with column names such as id, title, description, link, image_link, price, availability.</p>
+<input type="file" id="f" accept=".csv,.tsv,.txt"><br><br>
+<textarea id="t" placeholder="id,title,description,link,image_link,price,availability&#10;SKU1,Example product title here,A description of at least eighty characters about this example product so it passes the check,https://example.com/p1,https://example.com/p1.jpg,19.99 EUR,in_stock"></textarea><br><br>
+<button id="go">Check feed</button> <span id="n"></span>
+<div id="out"></div>
+<div class="box"><strong>Large feed or regular checks?</strong> This page handles a few thousand rows comfortably. For bigger files, or to run the same checks automatically, the <a href="https://apify.com/fish_0000/product-feed-auditor">Product Feed Auditor on Apify</a> does the same checks on a public feed URL for $0.005 per audited product.<br><small>Disclosure: I built both tools and I am the author of this page. The checks are the same rules, they do not predict what Google will decide, and they do not open your links or images.</small></div>
+<script>
+const REQUIRED = ["id", "title", "description", "link", "image_link", "price", "availability"];
+const AVAILABILITY = new Set(["in_stock", "out_of_stock", "preorder", "backorder"]);
+const CONDITIONS = new Set(["new", "refurbished", "used"]);
+
+function parseCsv(text) {
+  const rows = [];
+  let row = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+      else if (c === '"') q = false;
+      else cell += c;
+    } else if (c === '"') q = true;
+    else if (c === "," || c === "\t") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") {
+      if (c === "\r" && text[i + 1] === "\n") i++;
+      row.push(cell); cell = "";
+      if (row.some((x) => x !== "")) rows.push(row);
+      row = [];
+    } else cell += c;
+  }
+  row.push(cell);
+  if (row.some((x) => x !== "")) rows.push(row);
+  if (rows.length < 1) return [];
+  const header = rows[0].map((h) => h.trim().toLowerCase());
+  return rows.slice(1).map((r) => Object.fromEntries(header.map((h, i) => [h, (r[i] ?? "").trim()])));
+}
+
+function parsePrice(v) {
+  const m = /^(\d+(?:[.,]\d{1,2})?)\s+([A-Z]{3})$/.exec(v || "");
+  return m ? { amount: parseFloat(m[1].replace(",", ".")), currency: m[2] } : null;
+}
+
+function isUrl(v, https = false) {
+  try { const u = new URL(v); return https ? u.protocol === "https:" : /^https?:$/.test(u.protocol); }
+  catch { return false; }
+}
+
+/** Audite un produit. Retourne une liste de problèmes {severity, field, code, message}. */
+function auditProduct(p) {
+  const issues = [];
+  const add = (severity, field, code, message) => issues.push({ severity, field, code, message });
+  for (const f of REQUIRED) if (!p[f]) add("error", f, "missing_field", `Champ obligatoire manquant : ${f}`);
+  if (p.title) {
+    if (p.title.length > 150) add("error", "title", "title_too_long", "Titre > 150 caractères (rejet probable).");
+    else if (p.title.length < 20) add("warning", "title", "title_too_short", "Titre < 20 caractères : peu performant.");
+    if (p.title === p.title.toUpperCase() && /[A-Z]{6,}/.test(p.title)) add("warning", "title", "title_all_caps", "Titre entièrement en majuscules.");
+    if (/(promo|gratuit|livraison offerte|-\d+%)/i.test(p.title)) add("warning", "title", "title_promo_text", "Texte promotionnel dans le titre (non conforme).");
+  }
+  if (p.description) {
+    if (p.description.length > 5000) add("error", "description", "description_too_long", "Description > 5000 caractères.");
+    else if (p.description.length < 80) add("warning", "description", "description_too_short", "Description < 80 caractères.");
+    if (/<[a-z][\s\S]*>/i.test(p.description)) add("warning", "description", "description_html", "HTML dans la description.");
+  }
+  if (p.price) {
+    const pr = parsePrice(p.price);
+    if (!pr) add("error", "price", "price_format", 'Prix invalide, format attendu "19.99 EUR".');
+    else if (pr.amount <= 0) add("error", "price", "price_zero", "Prix nul ou négatif.");
+  }
+  if (p.sale_price) {
+    const sp = parsePrice(p.sale_price), pr = parsePrice(p.price);
+    if (!sp) add("error", "sale_price", "price_format", "Prix soldé invalide.");
+    else if (pr && sp.amount >= pr.amount) add("error", "sale_price", "sale_price_not_lower", "Prix soldé supérieur ou égal au prix.");
+  }
+  if (p.availability && !AVAILABILITY.has(p.availability)) add("error", "availability", "availability_invalid", "Valeur de disponibilité invalide.");
+  if (p.condition && !CONDITIONS.has(p.condition)) add("error", "condition", "condition_invalid", "Valeur de condition invalide.");
+  if (p.link && !isUrl(p.link)) add("error", "link", "link_invalid", "URL produit invalide.");
+  else if (p.link && !isUrl(p.link, true)) add("warning", "link", "link_not_https", "URL produit non HTTPS.");
+  if (p.image_link && !isUrl(p.image_link)) add("error", "image_link", "image_invalid", "URL image invalide.");
+  if (!p.gtin && !p.mpn && !p.brand) add("warning", "gtin", "no_identifier", "Aucun identifiant (gtin/mpn/brand) : visibilité réduite.");
+  if (p.gtin && !/^\d{8}$|^\d{12,14}$/.test(p.gtin)) add("error", "gtin", "gtin_format", "GTIN invalide (8, 12, 13 ou 14 chiffres).");
+  else if (p.gtin && !gtinChecksum(p.gtin)) add("error", "gtin", "gtin_checksum", "Clé de contrôle GTIN invalide.");
+  if (!p.google_product_category) add("info", "google_product_category", "no_category", "Catégorie Google absente.");
+  return issues;
+}
+
+function gtinChecksum(g) {
+  const d = g.split("").map(Number), check = d.pop();
+  let s = 0;
+  d.reverse().forEach((n, i) => (s += n * (i % 2 === 0 ? 3 : 1)));
+  return (10 - (s % 10)) % 10 === check;
+}
+
+/** Audite un flux complet. */
+function auditFeed(products) {
+  const seen = new Map();
+  const results = products.map((p, idx) => {
+    const issues = auditProduct(p);
+    if (p.id) {
+      if (seen.has(p.id)) issues.push({ severity: "error", field: "id", code: "duplicate_id", message: `ID dupliqué (ligne ${seen.get(p.id) + 2}).` });
+      else seen.set(p.id, idx);
+    }
+    return { id: p.id || `(ligne ${idx + 2})`, issues };
+  });
+  const count = (s) => results.reduce((a, r) => a + r.issues.filter((i) => i.severity === s).length, 0);
+  const withError = results.filter((r) => r.issues.some((i) => i.severity === "error")).length;
+  const total = products.length;
+  const byCode = {};
+  for (const r of results) for (const i of r.issues) byCode[i.code] = (byCode[i.code] || 0) + 1;
+  return {
+    summary: {
+      products: total,
+      errors: count("error"),
+      warnings: count("warning"),
+      infos: count("info"),
+      productsWithErrors: withError,
+      healthScore: total ? Math.round(((total - withError) / total) * 100) : 0,
+      topIssues: Object.entries(byCode).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([code, n]) => ({ code, count: n })),
+    },
+    results,
+  };
+}
+
+
+const $=id=>document.getElementById(id);
+$("f").onchange=e=>{const r=new FileReader();r.onload=()=>{$("t").value=r.result};r.readAsText(e.target.files[0])};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("go").onclick=()=>{
+ const rows=parseCsv($("t").value.trim()); if(!rows.length){$("out").innerHTML="<p>No product rows found.</p>";return;}
+ const rep=auditFeed(rows.slice(0,20000)),s=rep.summary;
+ let h="<h2>Result</h2><p><strong>Health score: "+s.healthScore+"%</strong> &middot; "+s.products+" products &middot; "+s.productsWithErrors+" with errors &middot; "+s.errors+" errors, "+s.warnings+" warnings, "+s.infos+" notes</p>";
+ if(s.topIssues.length){h+="<p>Most frequent: "+s.topIssues.map(i=>esc(i.code)+" ("+i.count+")").join(", ")+"</p>";}
+ h+="<table><tr><th>Product</th><th>Problems</th></tr>";
+ let shown=0;for(const r of rep.results){if(!r.issues.length)continue;if(++shown>300){h+="<tr><td colspan=2>Only the first 300 products with problems are shown.</td></tr>";break;}
+  h+="<tr><td>"+esc(r.id)+"</td><td>"+r.issues.map(i=>"<span class='"+i.severity+"'>["+i.severity+"] "+esc(i.field)+": "+esc(i.message)+"</span>").join("<br>")+"</td></tr>";}
+ $("out").innerHTML=h+"</table>";$("n").textContent="";
+};
+</script></body></html>
