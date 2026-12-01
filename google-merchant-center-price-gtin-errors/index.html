@@ -1,19 +1,20 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Google Merchant Center price errors: why "Mismatched value (page / feed)" happens</title><meta name="description" content="Price format, zero prices, currency mismatch and invalid GTIN: the six checks that fix most price disapprovals."><link rel="canonical" href="https://fish-takeover.github.io/feed-audit-notes/google-merchant-center-price-gtin-errors/"><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}a{color:#0b5fff}h1{line-height:1.2}</style></head><body><p><a href="https://fish-takeover.github.io/feed-audit-notes/">Feed Audit Notes</a></p><h1>Google Merchant Center price errors: why "Mismatched value (page / feed)" happens</h1><p>Price problems are among the most frequent causes of disapproved products in Google Merchant Center. They are also easy to fix once you know what to look for.</p>
-<h2>The 6 price and identifier errors to check first</h2>
-<ol>
-<li><strong>Wrong format.</strong> Google expects a number followed by an ISO currency code, for example 59.90 EUR. Values such as "59,90 €" or "EUR 59.90" are rejected.</li>
-<li><strong>Price of zero.</strong> A product at 0 EUR is disapproved unless it is a genuine free item.</li>
-<li><strong>Price different from the landing page.</strong> If the feed says 49.90 EUR and the product page shows 54.90 EUR, Google flags a mismatch. Re-sync your feed after every price change.</li>
-<li><strong>Currency mismatch.</strong> The feed currency must match the currency shown on the product page for the target country.</li>
-<li><strong>Invalid GTIN.</strong> A GTIN must be 8, 12, 13 or 14 digits and pass the check-digit rule. A typo makes the product unidentifiable.</li>
-<li><strong>No identifier at all.</strong> Without a GTIN, MPN or brand, many categories lose visibility. Add at least a brand and an MPN when no GTIN exists.</li>
-</ol>
-<h2>Check a whole feed in one pass</h2>
-<p>Export your feed as CSV or TSV, host it at a public URL, and run it through a checker. The Product Feed Auditor Actor on Apify reports price format, zero prices, GTIN format and missing identifiers for every product, at $0.005 per product audited and with no subscription: <a href="https://apify.com/fish_0000/product-feed-auditor">https://apify.com/fish_0000/product-feed-auditor</a></p>
-<h2>After fixing</h2>
-<ol>
-<li>Update the feed and re-fetch it in Merchant Center.</li>
-<li>Open Diagnostics and confirm the item issues are gone.</li>
-<li>Schedule regular feed updates so prices stay in sync.</li>
-</ol>
-<p><em>Disclosure: the author built the Product Feed Auditor Actor.</em></p></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>"Mismatched value (page / feed)": the price and GTIN mistakes that keep products disapproved</title><meta name="description" content="Price format, zero prices, feed vs page mismatch, currency and GTIN: six checks for Google Merchant Center."><link rel="canonical" href="https://fish-takeover.github.io/feed-audit-notes/google-merchant-center-price-gtin-errors/"><style>body{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.7;color:#222}a{color:#0b5fff}h1{line-height:1.25}h2{margin-top:2rem}</style></head><body><p><a href="https://fish-takeover.github.io/feed-audit-notes/">Feed Audit Notes</a></p><h1>"Mismatched value (page / feed)": the price and GTIN mistakes that keep products disapproved</h1><p>If you sell online with Google Shopping, you have probably met this message. The price in your feed does not match the price on your product page, or an identifier looks wrong, and the product disappears from the ads.</p>
+<p>Price and identifier problems are some of the most common reasons products get disapproved, and they are also some of the most fixable. This is what I check, in order.</p>
+<h2>1. The format is not what Google expects</h2>
+<p>A price must be a number followed by an ISO currency code, for example 59.90 EUR. Writing "59,90 €" or putting the currency first causes a rejection. If your feed comes from a spreadsheet, check the decimal separator too.</p>
+<h2>2. A price of zero</h2>
+<p>A product at 0.00 EUR is disapproved unless it really is free. It often happens when a variant has no price set and an export fills the gap with zero.</p>
+<h2>3. The feed and the page disagree</h2>
+<p>Your feed says 49.90 EUR, your page says 54.90 EUR because you changed the price yesterday. Google compares the two and flags the mismatch. The fix is not complicated, but it needs a feed that refreshes after every price change, not once a week.</p>
+<h2>4. The currency does not match the country</h2>
+<p>The feed currency has to match what the page shows for the target country. This one appears when a shop sells in several countries from one feed.</p>
+<h2>5. The GTIN is invalid</h2>
+<p>A GTIN has 8, 12, 13 or 14 digits and ends in a check digit. One mistyped digit makes the product impossible to identify, and Google will not match it to its catalogue.</p>
+<h2>6. There is no identifier at all</h2>
+<p>No GTIN, no brand and no MPN means the product is hard to place in many categories. If you have no GTIN, give Google at least a brand and an MPN.</p>
+<h2>Checking a whole feed in one pass</h2>
+<p>For a handful of products you can eyeball this. For a real catalogue, I would rather run a script. The Product Feed Auditor reads the public URL of your CSV or TSV feed and reports price format problems, zero prices, GTIN format and missing identifiers for every product.</p>
+<p>Pricing is $0.005 per product audited, so a 20-product trial is about ten cents. No subscription.</p>
+<p><strong>Run it on a sample of your feed:</strong> <a href="https://apify.com/fish_0000/product-feed-auditor">https://apify.com/fish_0000/product-feed-auditor</a></p>
+<p>One honest limit: it checks the format of your GTIN, not whether that number exists in a barcode database. For that, GS1 is the reference.</p>
+<p><em>Disclosure: I built this tool and I am the author of this article.</em></p></body></html>
