@@ -8,27 +8,30 @@
   }
  },
  "seenExternalUsers": 0,
- "runs": 1,
+ "runs": 2,
  "history": [
   {
    "ts": "2026-12-01T18:23:25.730Z",
    "ext": 0,
    "queue": 1,
    "best": "sitemap generator"
+  },
+  {
+   "ts": "2026-12-02T18:21:42.371Z",
+   "ext": 0,
+   "queue": 5,
+   "best": "sitemap generator"
   }
  ],
  "lastBest": "sitemap generator",
- "lastRun": "2026-12-01T18:23:25.730Z",
+ "lastRun": "2026-12-02T18:21:42.371Z",
  "lastMetrics": {
   "externalUsers": 0,
-  "queue": 1,
+  "queue": 5,
   "traffic": {
    "views": 0,
    "uniques": 0
   }
  },
- "wakeReasons": [
-  "File d'articles basse: 1",
-  "Premiere analyse de marche: meilleure niche sitemap generator (89)"
- ]
+ "wakeReasons": []
 }
