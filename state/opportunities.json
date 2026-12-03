@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T18:21:42.371Z",
+ "updated": "2026-12-03T18:16:33.668Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 66556,
-   "medianUsers": 773,
+   "totalUsersTop10": 66810,
+   "medianUsers": 779,
    "provenActors": 7,
    "smallActors": 3,
    "ppeShare": "9/10",
@@ -17,23 +17,23 @@
   },
   {
    "niche": "price monitor",
-   "score": 79,
-   "totalUsersTop10": 6200,
-   "medianUsers": 375,
-   "provenActors": 3,
-   "smallActors": 3,
+   "score": 76,
+   "totalUsersTop10": 6791,
+   "medianUsers": 475,
+   "provenActors": 4,
+   "smallActors": 2,
    "ppeShare": "10/10",
    "leaders": [
     "vittuhy/google-travel-hotel-prices",
-    "fascinating_lentil/amazon-scraper",
-    "vaunted/iherb-scraper"
+    "vaunted/iherb-scraper",
+    "fascinating_lentil/amazon-scraper"
    ]
   },
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 25018,
-   "medianUsers": 1265,
+   "totalUsersTop10": 25147,
+   "medianUsers": 1266,
    "provenActors": 8,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -46,8 +46,8 @@
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1495,
-   "medianUsers": 64,
+   "totalUsersTop10": 1502,
+   "medianUsers": 65,
    "provenActors": 1,
    "smallActors": 5,
    "ppeShare": "9/10",
@@ -60,8 +60,8 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 20556,
-   "medianUsers": 1140,
+   "totalUsersTop10": 20710,
+   "medianUsers": 1143,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -72,24 +72,10 @@
    ]
   },
   {
-   "niche": "broken link checker",
-   "score": 73,
-   "totalUsersTop10": 7841,
-   "medianUsers": 150,
-   "provenActors": 3,
-   "smallActors": 2,
-   "ppeShare": "10/10",
-   "leaders": [
-    "khadinakbar/broken-link-checker",
-    "parseforge/broken-link-checker",
-    "logiover/bulk-url-status-checker"
-   ]
-  },
-  {
    "niche": "seo audit",
-   "score": 70,
-   "totalUsersTop10": 7080,
-   "medianUsers": 245,
+   "score": 71,
+   "totalUsersTop10": 7202,
+   "medianUsers": 249,
    "provenActors": 3,
    "smallActors": 1,
    "ppeShare": "10/10",
@@ -100,10 +86,24 @@
    ]
   },
   {
+   "niche": "broken link checker",
+   "score": 70,
+   "totalUsersTop10": 8785,
+   "medianUsers": 159,
+   "provenActors": 4,
+   "smallActors": 1,
+   "ppeShare": "10/10",
+   "leaders": [
+    "khadinakbar/broken-link-checker",
+    "parseforge/broken-link-checker",
+    "logiover/bulk-url-status-checker"
+   ]
+  },
+  {
    "niche": "contact extractor",
    "score": 70,
-   "totalUsersTop10": 8435,
-   "medianUsers": 874,
+   "totalUsersTop10": 8461,
+   "medianUsers": 878,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -116,8 +116,8 @@
   {
    "niche": "domain whois",
    "score": 63,
-   "totalUsersTop10": 4045,
-   "medianUsers": 250,
+   "totalUsersTop10": 4081,
+   "medianUsers": 251,
    "provenActors": 1,
    "smallActors": 0,
    "ppeShare": "9/10",
@@ -153,7 +153,7 @@
    "rank": 2,
    "niche": "price monitor",
    "action": "content_and_existing_actor",
-   "why": "score 79/100, 3 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 76/100, 4 acteurs >=500 utilisateurs, 2 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   },
   {
    "rank": 3,
