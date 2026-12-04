@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T18:16:33.668Z",
+ "updated": "2026-12-04T18:17:38.473Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 66810,
-   "medianUsers": 779,
+   "totalUsersTop10": 67098,
+   "medianUsers": 791,
    "provenActors": 7,
    "smallActors": 3,
    "ppeShare": "9/10",
@@ -18,8 +18,8 @@
   {
    "niche": "price monitor",
    "score": 76,
-   "totalUsersTop10": 6791,
-   "medianUsers": 475,
+   "totalUsersTop10": 6950,
+   "medianUsers": 481,
    "provenActors": 4,
    "smallActors": 2,
    "ppeShare": "10/10",
@@ -32,8 +32,8 @@
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 25147,
-   "medianUsers": 1266,
+   "totalUsersTop10": 25502,
+   "medianUsers": 1267,
    "provenActors": 8,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -46,7 +46,7 @@
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1502,
+   "totalUsersTop10": 1526,
    "medianUsers": 65,
    "provenActors": 1,
    "smallActors": 5,
@@ -60,8 +60,8 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 20710,
-   "medianUsers": 1143,
+   "totalUsersTop10": 20980,
+   "medianUsers": 1148,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -72,10 +72,24 @@
    ]
   },
   {
+   "niche": "broken link checker",
+   "score": 73,
+   "totalUsersTop10": 7909,
+   "medianUsers": 157,
+   "provenActors": 3,
+   "smallActors": 2,
+   "ppeShare": "10/10",
+   "leaders": [
+    "khadinakbar/broken-link-checker",
+    "parseforge/broken-link-checker",
+    "logiover/bulk-url-status-checker"
+   ]
+  },
+  {
    "niche": "seo audit",
    "score": 71,
-   "totalUsersTop10": 7202,
-   "medianUsers": 249,
+   "totalUsersTop10": 7294,
+   "medianUsers": 251,
    "provenActors": 3,
    "smallActors": 1,
    "ppeShare": "10/10",
@@ -86,37 +100,23 @@
    ]
   },
   {
-   "niche": "broken link checker",
-   "score": 70,
-   "totalUsersTop10": 8785,
-   "medianUsers": 159,
-   "provenActors": 4,
-   "smallActors": 1,
-   "ppeShare": "10/10",
-   "leaders": [
-    "khadinakbar/broken-link-checker",
-    "parseforge/broken-link-checker",
-    "logiover/bulk-url-status-checker"
-   ]
-  },
-  {
    "niche": "contact extractor",
-   "score": 70,
-   "totalUsersTop10": 8461,
-   "medianUsers": 878,
+   "score": 71,
+   "totalUsersTop10": 9156,
+   "medianUsers": 892,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
+    "automation-lab/website-contact-finder",
     "betterdevsscrape/contact-details-extractor",
-    "delicious_zebu/contact-info-scraper-pay-per-result",
-    "leadsbrary/google-maps-email-extractor"
+    "delicious_zebu/contact-info-scraper-pay-per-result"
    ]
   },
   {
    "niche": "domain whois",
    "score": 63,
-   "totalUsersTop10": 4081,
+   "totalUsersTop10": 4110,
    "medianUsers": 251,
    "provenActors": 1,
    "smallActors": 0,
@@ -130,7 +130,7 @@
   {
    "niche": "json csv converter",
    "score": 55,
-   "totalUsersTop10": 183,
+   "totalUsersTop10": 184,
    "medianUsers": 3,
    "provenActors": 0,
    "smallActors": 9,
