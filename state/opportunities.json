@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T18:17:38.473Z",
+ "updated": "2026-12-05T18:21:12.435Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 67098,
-   "medianUsers": 791,
+   "totalUsersTop10": 67424,
+   "medianUsers": 796,
    "provenActors": 7,
    "smallActors": 3,
    "ppeShare": "9/10",
@@ -18,35 +18,35 @@
   {
    "niche": "price monitor",
    "score": 76,
-   "totalUsersTop10": 6950,
+   "totalUsersTop10": 6962,
    "medianUsers": 481,
    "provenActors": 4,
    "smallActors": 2,
    "ppeShare": "10/10",
    "leaders": [
     "vittuhy/google-travel-hotel-prices",
-    "vaunted/iherb-scraper",
-    "fascinating_lentil/amazon-scraper"
+    "fascinating_lentil/amazon-scraper",
+    "vaunted/iherb-scraper"
    ]
   },
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 25502,
-   "medianUsers": 1267,
+   "totalUsersTop10": 26095,
+   "medianUsers": 1517,
    "provenActors": 8,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
     "bounceverify/bounceverify-email-verifier",
     "michael.g/email-verifier-validator",
-    "vero-api/whatsapp-number-checker"
+    "devscrapper/whatsapp-number-validator"
    ]
   },
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1526,
+   "totalUsersTop10": 1532,
    "medianUsers": 65,
    "provenActors": 1,
    "smallActors": 5,
@@ -60,8 +60,8 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 20980,
-   "medianUsers": 1148,
+   "totalUsersTop10": 19357,
+   "medianUsers": 1152,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -73,9 +73,9 @@
   },
   {
    "niche": "broken link checker",
-   "score": 73,
-   "totalUsersTop10": 7909,
-   "medianUsers": 157,
+   "score": 74,
+   "totalUsersTop10": 7946,
+   "medianUsers": 161,
    "provenActors": 3,
    "smallActors": 2,
    "ppeShare": "10/10",
@@ -88,7 +88,7 @@
   {
    "niche": "seo audit",
    "score": 71,
-   "totalUsersTop10": 7294,
+   "totalUsersTop10": 7345,
    "medianUsers": 251,
    "provenActors": 3,
    "smallActors": 1,
@@ -102,8 +102,8 @@
   {
    "niche": "contact extractor",
    "score": 71,
-   "totalUsersTop10": 9156,
-   "medianUsers": 892,
+   "totalUsersTop10": 9188,
+   "medianUsers": 899,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -116,7 +116,7 @@
   {
    "niche": "domain whois",
    "score": 63,
-   "totalUsersTop10": 4110,
+   "totalUsersTop10": 4129,
    "medianUsers": 251,
    "provenActors": 1,
    "smallActors": 0,
@@ -124,7 +124,7 @@
    "leaders": [
     "santamaria-automations/domain-whois-dns",
     "automation-lab/domain-availability-checker",
-    "pro100chok/similarweb-scraper"
+    "agenscrape/whois-domain-lookup"
    ]
   },
   {
