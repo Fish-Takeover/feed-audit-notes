@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T18:21:37.898Z",
+ "updated": "2026-12-07T18:23:13.827Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 67669,
-   "medianUsers": 799,
+   "totalUsersTop10": 70853,
+   "medianUsers": 875,
    "provenActors": 7,
    "smallActors": 3,
    "ppeShare": "9/10",
@@ -16,10 +16,24 @@
    ]
   },
   {
+   "niche": "json csv converter",
+   "score": 77,
+   "totalUsersTop10": 8876,
+   "medianUsers": 211,
+   "provenActors": 2,
+   "smallActors": 3,
+   "ppeShare": "9/10",
+   "leaders": [
+    "humble-echidna/dataset-transform",
+    "web.harvester/excel-to-csv",
+    "parsebird/x-twitter-article-markdown"
+   ]
+  },
+  {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 26392,
-   "medianUsers": 1519,
+   "totalUsersTop10": 26561,
+   "medianUsers": 1520,
    "provenActors": 8,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -32,7 +46,7 @@
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1542,
+   "totalUsersTop10": 1545,
    "medianUsers": 65,
    "provenActors": 1,
    "smallActors": 5,
@@ -46,8 +60,8 @@
   {
    "niche": "price monitor",
    "score": 75,
-   "totalUsersTop10": 4356,
-   "medianUsers": 482,
+   "totalUsersTop10": 4400,
+   "medianUsers": 484,
    "provenActors": 4,
    "smallActors": 2,
    "ppeShare": "10/10",
@@ -60,8 +74,8 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 19580,
-   "medianUsers": 1154,
+   "totalUsersTop10": 19714,
+   "medianUsers": 1155,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -74,8 +88,8 @@
   {
    "niche": "broken link checker",
    "score": 74,
-   "totalUsersTop10": 8771,
-   "medianUsers": 168,
+   "totalUsersTop10": 8806,
+   "medianUsers": 173,
    "provenActors": 4,
    "smallActors": 2,
    "ppeShare": "10/10",
@@ -88,7 +102,7 @@
   {
    "niche": "seo audit",
    "score": 71,
-   "totalUsersTop10": 7379,
+   "totalUsersTop10": 7488,
    "medianUsers": 260,
    "provenActors": 3,
    "smallActors": 1,
@@ -101,44 +115,30 @@
   },
   {
    "niche": "contact extractor",
-   "score": 71,
-   "totalUsersTop10": 9212,
-   "medianUsers": 911,
-   "provenActors": 6,
+   "score": 70,
+   "totalUsersTop10": 7376,
+   "medianUsers": 826,
+   "provenActors": 5,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
     "automation-lab/website-contact-finder",
     "betterdevsscrape/contact-details-extractor",
-    "delicious_zebu/contact-info-scraper-pay-per-result"
+    "leadsbrary/google-maps-email-extractor"
    ]
   },
   {
    "niche": "domain whois",
-   "score": 63,
-   "totalUsersTop10": 4146,
-   "medianUsers": 253,
-   "provenActors": 1,
+   "score": 64,
+   "totalUsersTop10": 4850,
+   "medianUsers": 296,
+   "provenActors": 2,
    "smallActors": 0,
    "ppeShare": "9/10",
    "leaders": [
     "santamaria-automations/domain-whois-dns",
-    "automation-lab/domain-availability-checker",
-    "agenscrape/whois-domain-lookup"
-   ]
-  },
-  {
-   "niche": "json csv converter",
-   "score": 55,
-   "totalUsersTop10": 184,
-   "medianUsers": 3,
-   "provenActors": 0,
-   "smallActors": 9,
-   "ppeShare": "7/10",
-   "leaders": [
-    "web.harvester/excel-to-csv",
-    "parsebird/x-twitter-article-markdown",
-    "eloquent_mountain/json-to-csv-converter"
+    "vortex_data/similarweb-scraper",
+    "automation-lab/domain-availability-checker"
    ]
   }
  ],
@@ -151,15 +151,15 @@
   },
   {
    "rank": 2,
-   "niche": "feed validator",
+   "niche": "json csv converter",
    "action": "content_and_existing_actor",
-   "why": "score 75/100, 8 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 77/100, 2 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   },
   {
    "rank": 3,
-   "niche": "schema markup",
+   "niche": "feed validator",
    "action": "content_and_existing_actor",
-   "why": "score 75/100, 1 acteurs >=500 utilisateurs, 5 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 75/100, 8 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   }
  ]
 }
