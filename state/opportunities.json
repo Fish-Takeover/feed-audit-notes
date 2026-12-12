@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T18:16:35.673Z",
+ "updated": "2026-12-12T18:17:32.489Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 69036,
-   "medianUsers": 814,
-   "provenActors": 6,
+   "totalUsersTop10": 72890,
+   "medianUsers": 917,
+   "provenActors": 7,
    "smallActors": 3,
    "ppeShare": "9/10",
    "leaders": [
@@ -18,8 +18,8 @@
   {
    "niche": "price monitor",
    "score": 78,
-   "totalUsersTop10": 8456,
-   "medianUsers": 560,
+   "totalUsersTop10": 8475,
+   "medianUsers": 564,
    "provenActors": 5,
    "smallActors": 2,
    "ppeShare": "10/10",
@@ -32,8 +32,8 @@
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 28036,
-   "medianUsers": 1532,
+   "totalUsersTop10": 28233,
+   "medianUsers": 1550,
    "provenActors": 9,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -46,7 +46,7 @@
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1562,
+   "totalUsersTop10": 1569,
    "medianUsers": 67,
    "provenActors": 1,
    "smallActors": 5,
@@ -60,8 +60,8 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 20851,
-   "medianUsers": 1162,
+   "totalUsersTop10": 20995,
+   "medianUsers": 1166,
    "provenActors": 7,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -74,8 +74,8 @@
   {
    "niche": "seo audit",
    "score": 71,
-   "totalUsersTop10": 7884,
-   "medianUsers": 267,
+   "totalUsersTop10": 7947,
+   "medianUsers": 269,
    "provenActors": 3,
    "smallActors": 1,
    "ppeShare": "10/10",
@@ -88,8 +88,8 @@
   {
    "niche": "broken link checker",
    "score": 70,
-   "totalUsersTop10": 3152,
-   "medianUsers": 172,
+   "totalUsersTop10": 3219,
+   "medianUsers": 173,
    "provenActors": 3,
    "smallActors": 2,
    "ppeShare": "10/10",
@@ -102,8 +102,8 @@
   {
    "niche": "contact extractor",
    "score": 70,
-   "totalUsersTop10": 8262,
-   "medianUsers": 980,
+   "totalUsersTop10": 8276,
+   "medianUsers": 983,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -115,25 +115,25 @@
   },
   {
    "niche": "domain whois",
-   "score": 63,
-   "totalUsersTop10": 3795,
-   "medianUsers": 304,
+   "score": 64,
+   "totalUsersTop10": 4939,
+   "medianUsers": 305,
    "provenActors": 2,
    "smallActors": 0,
    "ppeShare": "9/10",
    "leaders": [
     "santamaria-automations/domain-whois-dns",
     "automation-lab/domain-availability-checker",
-    "agenscrape/whois-domain-lookup"
+    "vortex_data/similarweb-scraper"
    ]
   },
   {
    "niche": "json csv converter",
-   "score": 55,
-   "totalUsersTop10": 186,
-   "medianUsers": 3,
+   "score": 61,
+   "totalUsersTop10": 290,
+   "medianUsers": 16,
    "provenActors": 0,
-   "smallActors": 9,
+   "smallActors": 8,
    "ppeShare": "7/10",
    "leaders": [
     "web.harvester/excel-to-csv",
@@ -147,7 +147,7 @@
    "rank": 1,
    "niche": "sitemap generator",
    "action": "content_and_existing_actor",
-   "why": "score 89/100, 6 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 89/100, 7 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   },
   {
    "rank": 2,
