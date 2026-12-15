@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T18:19:57.243Z",
+ "updated": "2026-12-15T18:22:08.056Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 70710,
-   "medianUsers": 821,
+   "totalUsersTop10": 74154,
+   "medianUsers": 957,
    "provenActors": 7,
    "smallActors": 3,
    "ppeShare": "9/10",
@@ -16,23 +16,37 @@
    ]
   },
   {
+   "niche": "price monitor",
+   "score": 81,
+   "totalUsersTop10": 7995,
+   "medianUsers": 493,
+   "provenActors": 4,
+   "smallActors": 3,
+   "ppeShare": "10/10",
+   "leaders": [
+    "epicscrapers/vinted-search-scraper",
+    "vittuhy/google-travel-hotel-prices",
+    "vaunted/iherb-scraper"
+   ]
+  },
+  {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 28451,
-   "medianUsers": 1555,
+   "totalUsersTop10": 28838,
+   "medianUsers": 1559,
    "provenActors": 9,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
     "bounceverify/bounceverify-email-verifier",
-    "vero-api/whatsapp-number-checker",
-    "michael.g/email-verifier-validator"
+    "michael.g/email-verifier-validator",
+    "devscrapper/whatsapp-number-validator"
    ]
   },
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1573,
+   "totalUsersTop10": 1578,
    "medianUsers": 67,
    "provenActors": 1,
    "smallActors": 5,
@@ -44,23 +58,9 @@
    ]
   },
   {
-   "niche": "price monitor",
-   "score": 75,
-   "totalUsersTop10": 4520,
-   "medianUsers": 492,
-   "provenActors": 4,
-   "smallActors": 2,
-   "ppeShare": "10/10",
-   "leaders": [
-    "vittuhy/google-travel-hotel-prices",
-    "vaunted/iherb-scraper",
-    "thirdwatch/amazon-product-scraper"
-   ]
-  },
-  {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 23105,
+   "totalUsersTop10": 21513,
    "medianUsers": 1167,
    "provenActors": 7,
    "smallActors": 0,
@@ -72,24 +72,10 @@
    ]
   },
   {
-   "niche": "broken link checker",
-   "score": 74,
-   "totalUsersTop10": 8309,
-   "medianUsers": 177,
-   "provenActors": 3,
-   "smallActors": 2,
-   "ppeShare": "10/10",
-   "leaders": [
-    "khadinakbar/broken-link-checker",
-    "parseforge/broken-link-checker",
-    "logiover/bulk-url-status-checker"
-   ]
-  },
-  {
    "niche": "seo audit",
    "score": 71,
-   "totalUsersTop10": 8013,
-   "medianUsers": 269,
+   "totalUsersTop10": 8060,
+   "medianUsers": 272,
    "provenActors": 3,
    "smallActors": 1,
    "ppeShare": "10/10",
@@ -100,45 +86,59 @@
    ]
   },
   {
-   "niche": "json csv converter",
+   "niche": "broken link checker",
    "score": 71,
-   "totalUsersTop10": 3399,
-   "medianUsers": 226,
-   "provenActors": 3,
-   "smallActors": 2,
+   "totalUsersTop10": 2371,
+   "medianUsers": 99,
+   "provenActors": 2,
+   "smallActors": 3,
    "ppeShare": "10/10",
    "leaders": [
-    "humble-echidna/dataset-transform",
-    "web.harvester/excel-to-csv",
-    "parsebird/x-twitter-article-markdown"
+    "khadinakbar/broken-link-checker",
+    "logiover/bulk-url-status-checker",
+    "parseforge/broken-link-checker"
    ]
   },
   {
    "niche": "contact extractor",
-   "score": 70,
-   "totalUsersTop10": 7568,
-   "medianUsers": 838,
-   "provenActors": 5,
+   "score": 71,
+   "totalUsersTop10": 9512,
+   "medianUsers": 999,
+   "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
     "automation-lab/website-contact-finder",
     "betterdevsscrape/contact-details-extractor",
-    "leadsbrary/google-maps-email-extractor"
+    "delicious_zebu/contact-info-scraper-pay-per-result"
    ]
   },
   {
    "niche": "domain whois",
-   "score": 64,
-   "totalUsersTop10": 4961,
-   "medianUsers": 307,
-   "provenActors": 2,
+   "score": 63,
+   "totalUsersTop10": 4241,
+   "medianUsers": 263,
+   "provenActors": 1,
    "smallActors": 0,
    "ppeShare": "9/10",
    "leaders": [
     "santamaria-automations/domain-whois-dns",
-    "vortex_data/similarweb-scraper",
-    "automation-lab/domain-availability-checker"
+    "automation-lab/domain-availability-checker",
+    "agenscrape/whois-domain-lookup"
+   ]
+  },
+  {
+   "niche": "json csv converter",
+   "score": 61,
+   "totalUsersTop10": 291,
+   "medianUsers": 16,
+   "provenActors": 0,
+   "smallActors": 8,
+   "ppeShare": "7/10",
+   "leaders": [
+    "web.harvester/excel-to-csv",
+    "parsebird/x-twitter-article-markdown",
+    "eloquent_mountain/json-to-csv-converter"
    ]
   }
  ],
@@ -151,15 +151,15 @@
   },
   {
    "rank": 2,
-   "niche": "feed validator",
+   "niche": "price monitor",
    "action": "content_and_existing_actor",
-   "why": "score 75/100, 9 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 81/100, 4 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   },
   {
    "rank": 3,
-   "niche": "schema markup",
+   "niche": "feed validator",
    "action": "content_and_existing_actor",
-   "why": "score 75/100, 1 acteurs >=500 utilisateurs, 5 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 75/100, 9 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   }
  ]
 }
