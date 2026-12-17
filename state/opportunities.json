@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T18:22:28.264Z",
+ "updated": "2026-12-17T18:17:58.151Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 74752,
-   "medianUsers": 965,
+   "totalUsersTop10": 72309,
+   "medianUsers": 851,
    "provenActors": 7,
    "smallActors": 3,
    "ppeShare": "9/10",
@@ -18,7 +18,7 @@
   {
    "niche": "price monitor",
    "score": 81,
-   "totalUsersTop10": 8026,
+   "totalUsersTop10": 8049,
    "medianUsers": 493,
    "provenActors": 4,
    "smallActors": 3,
@@ -32,22 +32,22 @@
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 29194,
-   "medianUsers": 1562,
-   "provenActors": 9,
+   "totalUsersTop10": 29390,
+   "medianUsers": 1578,
+   "provenActors": 10,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
     "bounceverify/bounceverify-email-verifier",
-    "michael.g/email-verifier-validator",
-    "devscrapper/whatsapp-number-validator"
+    "vero-api/whatsapp-number-checker",
+    "michael.g/email-verifier-validator"
    ]
   },
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1585,
-   "medianUsers": 67,
+   "totalUsersTop10": 1590,
+   "medianUsers": 69,
    "provenActors": 1,
    "smallActors": 5,
    "ppeShare": "9/10",
@@ -60,9 +60,9 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 21853,
-   "medianUsers": 1168,
-   "provenActors": 7,
+   "totalUsersTop10": 22022,
+   "medianUsers": 1169,
+   "provenActors": 8,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
@@ -72,9 +72,23 @@
    ]
   },
   {
+   "niche": "broken link checker",
+   "score": 74,
+   "totalUsersTop10": 8403,
+   "medianUsers": 180,
+   "provenActors": 3,
+   "smallActors": 2,
+   "ppeShare": "10/10",
+   "leaders": [
+    "khadinakbar/broken-link-checker",
+    "logiover/bulk-url-status-checker",
+    "parseforge/broken-link-checker"
+   ]
+  },
+  {
    "niche": "seo audit",
    "score": 71,
-   "totalUsersTop10": 8110,
+   "totalUsersTop10": 8157,
    "medianUsers": 272,
    "provenActors": 3,
    "smallActors": 1,
@@ -86,24 +100,10 @@
    ]
   },
   {
-   "niche": "broken link checker",
-   "score": 71,
-   "totalUsersTop10": 2399,
-   "medianUsers": 99,
-   "provenActors": 2,
-   "smallActors": 3,
-   "ppeShare": "10/10",
-   "leaders": [
-    "khadinakbar/broken-link-checker",
-    "logiover/bulk-url-status-checker",
-    "parseforge/broken-link-checker"
-   ]
-  },
-  {
    "niche": "contact extractor",
    "score": 71,
-   "totalUsersTop10": 9543,
-   "medianUsers": 1004,
+   "totalUsersTop10": 9586,
+   "medianUsers": 1014,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -115,22 +115,22 @@
   },
   {
    "niche": "domain whois",
-   "score": 64,
-   "totalUsersTop10": 5005,
-   "medianUsers": 314,
-   "provenActors": 2,
+   "score": 63,
+   "totalUsersTop10": 4270,
+   "medianUsers": 266,
+   "provenActors": 1,
    "smallActors": 0,
    "ppeShare": "9/10",
    "leaders": [
     "santamaria-automations/domain-whois-dns",
     "automation-lab/domain-availability-checker",
-    "vortex_data/similarweb-scraper"
+    "bridgeworks/domain-checker"
    ]
   },
   {
    "niche": "json csv converter",
    "score": 61,
-   "totalUsersTop10": 292,
+   "totalUsersTop10": 293,
    "medianUsers": 16,
    "provenActors": 0,
    "smallActors": 8,
@@ -159,7 +159,7 @@
    "rank": 3,
    "niche": "feed validator",
    "action": "content_and_existing_actor",
-   "why": "score 75/100, 9 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 75/100, 10 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   }
  ]
 }
