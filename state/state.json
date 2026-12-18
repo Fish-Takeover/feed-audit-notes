@@ -8,7 +8,7 @@
   }
  },
  "seenExternalUsers": 0,
- "runs": 17,
+ "runs": 18,
  "history": [
   {
    "ts": "2026-12-01T18:23:25.730Z",
@@ -111,19 +111,23 @@
    "ext": 0,
    "queue": 2,
    "best": "sitemap generator"
+  },
+  {
+   "ts": "2026-12-18T18:21:21.793Z",
+   "ext": 0,
+   "queue": 6,
+   "best": "sitemap generator"
   }
  ],
  "lastBest": "sitemap generator",
- "lastRun": "2026-12-17T18:17:58.151Z",
+ "lastRun": "2026-12-18T18:21:21.793Z",
  "lastMetrics": {
   "externalUsers": 0,
-  "queue": 2,
+  "queue": 6,
   "traffic": {
-   "views": 2,
-   "uniques": 1
+   "views": 23,
+   "uniques": 2
   }
  },
- "wakeReasons": [
-  "File d'articles basse: 2"
- ]
+ "wakeReasons": []
 }
