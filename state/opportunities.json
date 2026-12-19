@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-18T18:21:21.793Z",
+ "updated": "2026-12-19T18:19:28.293Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 72203,
-   "medianUsers": 855,
+   "totalUsersTop10": 73026,
+   "medianUsers": 1001,
    "provenActors": 6,
    "smallActors": 3,
    "ppeShare": "9/10",
    "leaders": [
     "apify/screenshot-url",
     "braveleads/leads-finder-linkedin-apollo-leads-generator",
-    "danitn11/flux2-klein-image-generator"
+    "epctex/traffic-generator"
    ]
   },
   {
    "niche": "price monitor",
    "score": 81,
-   "totalUsersTop10": 8066,
-   "medianUsers": 493,
+   "totalUsersTop10": 7342,
+   "medianUsers": 495,
    "provenActors": 4,
    "smallActors": 3,
    "ppeShare": "10/10",
    "leaders": [
-    "epicscrapers/vinted-search-scraper",
     "vaunted/iherb-scraper",
-    "vittuhy/google-travel-hotel-prices"
+    "vittuhy/google-travel-hotel-prices",
+    "usefulapi/shopify-products"
    ]
   },
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 29669,
-   "medianUsers": 1579,
+   "totalUsersTop10": 29984,
+   "medianUsers": 1581,
    "provenActors": 10,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
     "bounceverify/bounceverify-email-verifier",
-    "vero-api/whatsapp-number-checker",
-    "devscrapper/whatsapp-number-validator"
+    "devscrapper/whatsapp-number-validator",
+    "blessiticus/email-verifier-pro"
    ]
   },
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1592,
+   "totalUsersTop10": 1593,
    "medianUsers": 69,
    "provenActors": 1,
    "smallActors": 5,
@@ -60,8 +60,8 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 22083,
-   "medianUsers": 1169,
+   "totalUsersTop10": 22287,
+   "medianUsers": 1170,
    "provenActors": 8,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -74,7 +74,7 @@
   {
    "niche": "broken link checker",
    "score": 74,
-   "totalUsersTop10": 8421,
+   "totalUsersTop10": 8461,
    "medianUsers": 182,
    "provenActors": 3,
    "smallActors": 2,
@@ -86,10 +86,24 @@
    ]
   },
   {
+   "niche": "contact extractor",
+   "score": 72,
+   "totalUsersTop10": 12116,
+   "medianUsers": 1022,
+   "provenActors": 6,
+   "smallActors": 0,
+   "ppeShare": "10/10",
+   "leaders": [
+    "devil_port369-owner/instagram-email-phone-scraper-pay-per-result",
+    "automation-lab/website-contact-finder",
+    "betterdevsscrape/contact-details-extractor"
+   ]
+  },
+  {
    "niche": "seo audit",
    "score": 71,
-   "totalUsersTop10": 8195,
-   "medianUsers": 274,
+   "totalUsersTop10": 8167,
+   "medianUsers": 275,
    "provenActors": 3,
    "smallActors": 1,
    "ppeShare": "10/10",
@@ -100,24 +114,10 @@
    ]
   },
   {
-   "niche": "contact extractor",
-   "score": 70,
-   "totalUsersTop10": 7679,
-   "medianUsers": 844,
-   "provenActors": 5,
-   "smallActors": 0,
-   "ppeShare": "10/10",
-   "leaders": [
-    "automation-lab/website-contact-finder",
-    "betterdevsscrape/contact-details-extractor",
-    "delicious_zebu/contact-info-scraper-pay-per-result"
-   ]
-  },
-  {
    "niche": "domain whois",
    "score": 67,
-   "totalUsersTop10": 4257,
-   "medianUsers": 268,
+   "totalUsersTop10": 4271,
+   "medianUsers": 269,
    "provenActors": 1,
    "smallActors": 1,
    "ppeShare": "9/10",
