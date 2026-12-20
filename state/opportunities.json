@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-19T18:19:28.293Z",
+ "updated": "2026-12-20T18:23:49.860Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 73026,
-   "medianUsers": 1001,
+   "totalUsersTop10": 73336,
+   "medianUsers": 1008,
    "provenActors": 6,
    "smallActors": 3,
    "ppeShare": "9/10",
    "leaders": [
     "apify/screenshot-url",
     "braveleads/leads-finder-linkedin-apollo-leads-generator",
-    "epctex/traffic-generator"
+    "fayoussef/bulk-ai-image-generator"
    ]
   },
   {
    "niche": "price monitor",
    "score": 81,
-   "totalUsersTop10": 7342,
-   "medianUsers": 495,
+   "totalUsersTop10": 7362,
+   "medianUsers": 496,
    "provenActors": 4,
    "smallActors": 3,
    "ppeShare": "10/10",
    "leaders": [
+    "usefulapi/shopify-products",
     "vaunted/iherb-scraper",
-    "vittuhy/google-travel-hotel-prices",
-    "usefulapi/shopify-products"
+    "vittuhy/google-travel-hotel-prices"
    ]
   },
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 29984,
-   "medianUsers": 1581,
+   "totalUsersTop10": 30090,
+   "medianUsers": 1582,
    "provenActors": 10,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
     "bounceverify/bounceverify-email-verifier",
-    "devscrapper/whatsapp-number-validator",
-    "blessiticus/email-verifier-pro"
+    "vero-api/whatsapp-number-checker",
+    "devscrapper/whatsapp-number-validator"
    ]
   },
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1593,
+   "totalUsersTop10": 1596,
    "medianUsers": 69,
    "provenActors": 1,
    "smallActors": 5,
@@ -60,7 +60,7 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 22287,
+   "totalUsersTop10": 22367,
    "medianUsers": 1170,
    "provenActors": 8,
    "smallActors": 0,
@@ -74,8 +74,8 @@
   {
    "niche": "broken link checker",
    "score": 74,
-   "totalUsersTop10": 8461,
-   "medianUsers": 182,
+   "totalUsersTop10": 8502,
+   "medianUsers": 183,
    "provenActors": 3,
    "smallActors": 2,
    "ppeShare": "10/10",
@@ -88,8 +88,8 @@
   {
    "niche": "contact extractor",
    "score": 72,
-   "totalUsersTop10": 12116,
-   "medianUsers": 1022,
+   "totalUsersTop10": 12136,
+   "medianUsers": 1026,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -102,7 +102,7 @@
   {
    "niche": "seo audit",
    "score": 71,
-   "totalUsersTop10": 8167,
+   "totalUsersTop10": 8253,
    "medianUsers": 275,
    "provenActors": 3,
    "smallActors": 1,
@@ -114,31 +114,31 @@
    ]
   },
   {
+   "niche": "json csv converter",
+   "score": 70,
+   "totalUsersTop10": 2433,
+   "medianUsers": 108,
+   "provenActors": 1,
+   "smallActors": 3,
+   "ppeShare": "9/10",
+   "leaders": [
+    "humble-echidna/dataset-transform",
+    "web.harvester/excel-to-csv",
+    "gochujang/excel-extractor"
+   ]
+  },
+  {
    "niche": "domain whois",
-   "score": 67,
-   "totalUsersTop10": 4271,
+   "score": 63,
+   "totalUsersTop10": 4285,
    "medianUsers": 269,
    "provenActors": 1,
-   "smallActors": 1,
+   "smallActors": 0,
    "ppeShare": "9/10",
    "leaders": [
     "santamaria-automations/domain-whois-dns",
     "automation-lab/domain-availability-checker",
     "bridgeworks/domain-checker"
-   ]
-  },
-  {
-   "niche": "json csv converter",
-   "score": 63,
-   "totalUsersTop10": 295,
-   "medianUsers": 16,
-   "provenActors": 0,
-   "smallActors": 8,
-   "ppeShare": "8/10",
-   "leaders": [
-    "web.harvester/excel-to-csv",
-    "parsebird/x-twitter-article-markdown",
-    "gochujang/excel-extractor"
    ]
   }
  ],
