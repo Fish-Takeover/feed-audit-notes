@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T18:23:49.860Z",
+ "updated": "2026-12-21T18:18:31.330Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 73336,
-   "medianUsers": 1008,
+   "totalUsersTop10": 73833,
+   "medianUsers": 1017,
    "provenActors": 6,
    "smallActors": 3,
    "ppeShare": "9/10",
@@ -18,7 +18,7 @@
   {
    "niche": "price monitor",
    "score": 81,
-   "totalUsersTop10": 7362,
+   "totalUsersTop10": 7373,
    "medianUsers": 496,
    "provenActors": 4,
    "smallActors": 3,
@@ -32,21 +32,21 @@
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 30090,
-   "medianUsers": 1582,
+   "totalUsersTop10": 30190,
+   "medianUsers": 1583,
    "provenActors": 10,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
     "bounceverify/bounceverify-email-verifier",
-    "vero-api/whatsapp-number-checker",
-    "devscrapper/whatsapp-number-validator"
+    "devscrapper/whatsapp-number-validator",
+    "blessiticus/email-verifier-pro"
    ]
   },
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1596,
+   "totalUsersTop10": 1600,
    "medianUsers": 69,
    "provenActors": 1,
    "smallActors": 5,
@@ -60,7 +60,7 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 22367,
+   "totalUsersTop10": 22442,
    "medianUsers": 1170,
    "provenActors": 8,
    "smallActors": 0,
@@ -74,8 +74,8 @@
   {
    "niche": "broken link checker",
    "score": 74,
-   "totalUsersTop10": 8502,
-   "medianUsers": 183,
+   "totalUsersTop10": 8542,
+   "medianUsers": 184,
    "provenActors": 3,
    "smallActors": 2,
    "ppeShare": "10/10",
@@ -86,24 +86,10 @@
    ]
   },
   {
-   "niche": "contact extractor",
-   "score": 72,
-   "totalUsersTop10": 12136,
-   "medianUsers": 1026,
-   "provenActors": 6,
-   "smallActors": 0,
-   "ppeShare": "10/10",
-   "leaders": [
-    "devil_port369-owner/instagram-email-phone-scraper-pay-per-result",
-    "automation-lab/website-contact-finder",
-    "betterdevsscrape/contact-details-extractor"
-   ]
-  },
-  {
    "niche": "seo audit",
    "score": 71,
-   "totalUsersTop10": 8253,
-   "medianUsers": 275,
+   "totalUsersTop10": 7906,
+   "medianUsers": 226,
    "provenActors": 3,
    "smallActors": 1,
    "ppeShare": "10/10",
@@ -114,23 +100,23 @@
    ]
   },
   {
-   "niche": "json csv converter",
-   "score": 70,
-   "totalUsersTop10": 2433,
-   "medianUsers": 108,
-   "provenActors": 1,
-   "smallActors": 3,
-   "ppeShare": "9/10",
+   "niche": "contact extractor",
+   "score": 71,
+   "totalUsersTop10": 10609,
+   "medianUsers": 845,
+   "provenActors": 5,
+   "smallActors": 0,
+   "ppeShare": "10/10",
    "leaders": [
-    "humble-echidna/dataset-transform",
-    "web.harvester/excel-to-csv",
-    "gochujang/excel-extractor"
+    "devil_port369-owner/instagram-email-phone-scraper-pay-per-result",
+    "betterdevsscrape/contact-details-extractor",
+    "delicious_zebu/contact-info-scraper-pay-per-result"
    ]
   },
   {
    "niche": "domain whois",
    "score": 63,
-   "totalUsersTop10": 4285,
+   "totalUsersTop10": 4296,
    "medianUsers": 269,
    "provenActors": 1,
    "smallActors": 0,
@@ -139,6 +125,20 @@
     "santamaria-automations/domain-whois-dns",
     "automation-lab/domain-availability-checker",
     "bridgeworks/domain-checker"
+   ]
+  },
+  {
+   "niche": "json csv converter",
+   "score": 63,
+   "totalUsersTop10": 297,
+   "medianUsers": 16,
+   "provenActors": 0,
+   "smallActors": 8,
+   "ppeShare": "8/10",
+   "leaders": [
+    "web.harvester/excel-to-csv",
+    "parsebird/x-twitter-article-markdown",
+    "gochujang/excel-extractor"
    ]
   }
  ],
