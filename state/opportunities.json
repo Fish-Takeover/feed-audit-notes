@@ -1,53 +1,53 @@
 {
- "updated": "2026-12-23T18:18:05.746Z",
+ "updated": "2026-12-24T18:17:37.209Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
    "score": 89,
-   "totalUsersTop10": 75299,
-   "medianUsers": 1045,
+   "totalUsersTop10": 76361,
+   "medianUsers": 1072,
    "provenActors": 6,
    "smallActors": 3,
    "ppeShare": "9/10",
    "leaders": [
     "apify/screenshot-url",
     "braveleads/leads-finder-linkedin-apollo-leads-generator",
-    "epctex/traffic-generator"
+    "danitn11/flux2-klein-image-generator"
    ]
   },
   {
    "niche": "price monitor",
    "score": 81,
-   "totalUsersTop10": 7417,
+   "totalUsersTop10": 8872,
    "medianUsers": 500,
    "provenActors": 5,
    "smallActors": 3,
    "ppeShare": "10/10",
    "leaders": [
+    "zen-studio/aliexpress-scraper",
     "usefulapi/shopify-products",
-    "vaunted/iherb-scraper",
     "vittuhy/google-travel-hotel-prices"
    ]
   },
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 30677,
-   "medianUsers": 1589,
-   "provenActors": 10,
+   "totalUsersTop10": 29743,
+   "medianUsers": 1403,
+   "provenActors": 9,
    "smallActors": 0,
    "ppeShare": "10/10",
    "leaders": [
     "bounceverify/bounceverify-email-verifier",
-    "vero-api/whatsapp-number-checker",
-    "devscrapper/whatsapp-number-validator"
+    "devscrapper/whatsapp-number-validator",
+    "blessiticus/email-verifier-pro"
    ]
   },
   {
    "niche": "schema markup",
    "score": 75,
-   "totalUsersTop10": 1609,
-   "medianUsers": 70,
+   "totalUsersTop10": 1616,
+   "medianUsers": 71,
    "provenActors": 1,
    "smallActors": 5,
    "ppeShare": "9/10",
@@ -60,8 +60,8 @@
   {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 22731,
-   "medianUsers": 1171,
+   "totalUsersTop10": 22981,
+   "medianUsers": 1172,
    "provenActors": 8,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -74,8 +74,8 @@
   {
    "niche": "broken link checker",
    "score": 74,
-   "totalUsersTop10": 8665,
-   "medianUsers": 186,
+   "totalUsersTop10": 8785,
+   "medianUsers": 187,
    "provenActors": 3,
    "smallActors": 2,
    "ppeShare": "10/10",
@@ -88,8 +88,8 @@
   {
    "niche": "contact extractor",
    "score": 72,
-   "totalUsersTop10": 12592,
-   "medianUsers": 1040,
+   "totalUsersTop10": 12613,
+   "medianUsers": 1046,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -100,24 +100,10 @@
    ]
   },
   {
-   "niche": "seo audit",
-   "score": 65,
-   "totalUsersTop10": 2835,
-   "medianUsers": 144,
-   "provenActors": 2,
-   "smallActors": 1,
-   "ppeShare": "10/10",
-   "leaders": [
-    "smart-digital/complete-seo-audit-tool",
-    "logiover/website-seo-audit-crawler",
-    "autofacts/metadata-scraper"
-   ]
-  },
-  {
    "niche": "domain whois",
    "score": 63,
-   "totalUsersTop10": 4058,
-   "medianUsers": 246,
+   "totalUsersTop10": 4319,
+   "medianUsers": 272,
    "provenActors": 1,
    "smallActors": 0,
    "ppeShare": "9/10",
@@ -128,17 +114,31 @@
    ]
   },
   {
+   "niche": "seo audit",
+   "score": 61,
+   "totalUsersTop10": 2852,
+   "medianUsers": 147,
+   "provenActors": 2,
+   "smallActors": 0,
+   "ppeShare": "10/10",
+   "leaders": [
+    "smart-digital/complete-seo-audit-tool",
+    "logiover/website-seo-audit-crawler",
+    "autofacts/metadata-scraper"
+   ]
+  },
+  {
    "niche": "json csv converter",
-   "score": 59,
-   "totalUsersTop10": 259,
-   "medianUsers": 3,
+   "score": 57,
+   "totalUsersTop10": 180,
+   "medianUsers": 2,
    "provenActors": 0,
-   "smallActors": 8,
+   "smallActors": 9,
    "ppeShare": "9/10",
    "leaders": [
     "web.harvester/excel-to-csv",
-    "parsebird/x-twitter-article-markdown",
-    "gochujang/excel-extractor"
+    "gochujang/excel-extractor",
+    "zinin/public-google-sheets-to-json"
    ]
   }
  ],
@@ -159,7 +159,7 @@
    "rank": 3,
    "niche": "feed validator",
    "action": "content_and_existing_actor",
-   "why": "score 75/100, 10 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 75/100, 9 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   }
  ]
 }
