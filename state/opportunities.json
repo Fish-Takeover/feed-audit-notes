@@ -1,39 +1,53 @@
 {
- "updated": "2026-12-24T18:17:37.209Z",
+ "updated": "2026-12-25T18:19:03.965Z",
  "opportunities": [
   {
    "niche": "sitemap generator",
-   "score": 89,
-   "totalUsersTop10": 76361,
-   "medianUsers": 1072,
-   "provenActors": 6,
-   "smallActors": 3,
+   "score": 82,
+   "totalUsersTop10": 81423,
+   "medianUsers": 1304,
+   "provenActors": 7,
+   "smallActors": 1,
    "ppeShare": "9/10",
    "leaders": [
     "apify/screenshot-url",
     "braveleads/leads-finder-linkedin-apollo-leads-generator",
-    "danitn11/flux2-klein-image-generator"
+    "epctex/traffic-generator"
    ]
   },
   {
    "niche": "price monitor",
    "score": 81,
-   "totalUsersTop10": 8872,
+   "totalUsersTop10": 7444,
    "medianUsers": 500,
    "provenActors": 5,
    "smallActors": 3,
    "ppeShare": "10/10",
    "leaders": [
-    "zen-studio/aliexpress-scraper",
     "usefulapi/shopify-products",
+    "vaunted/iherb-scraper",
     "vittuhy/google-travel-hotel-prices"
+   ]
+  },
+  {
+   "niche": "schema markup",
+   "score": 77,
+   "totalUsersTop10": 1602,
+   "medianUsers": 72,
+   "provenActors": 1,
+   "smallActors": 5,
+   "ppeShare": "10/10",
+   "leaders": [
+    "smart-digital/complete-seo-audit-tool",
+    "autofacts/metadata-scraper",
+    "maximedupre/schema-markup-validator"
    ]
   },
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 29743,
-   "medianUsers": 1403,
+   "totalUsersTop10": 29960,
+   "medianUsers": 1412,
    "provenActors": 9,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -44,24 +58,10 @@
    ]
   },
   {
-   "niche": "schema markup",
-   "score": 75,
-   "totalUsersTop10": 1616,
-   "medianUsers": 71,
-   "provenActors": 1,
-   "smallActors": 5,
-   "ppeShare": "9/10",
-   "leaders": [
-    "smart-digital/complete-seo-audit-tool",
-    "autofacts/metadata-scraper",
-    "maximedupre/schema-markup-validator"
-   ]
-  },
-  {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 22981,
-   "medianUsers": 1172,
+   "totalUsersTop10": 23167,
+   "medianUsers": 1173,
    "provenActors": 8,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -74,7 +74,7 @@
   {
    "niche": "broken link checker",
    "score": 74,
-   "totalUsersTop10": 8785,
+   "totalUsersTop10": 8894,
    "medianUsers": 187,
    "provenActors": 3,
    "smallActors": 2,
@@ -88,8 +88,8 @@
   {
    "niche": "contact extractor",
    "score": 72,
-   "totalUsersTop10": 12613,
-   "medianUsers": 1046,
+   "totalUsersTop10": 12630,
+   "medianUsers": 1050,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -100,40 +100,40 @@
    ]
   },
   {
+   "niche": "seo audit",
+   "score": 65,
+   "totalUsersTop10": 2755,
+   "medianUsers": 147,
+   "provenActors": 2,
+   "smallActors": 1,
+   "ppeShare": "10/10",
+   "leaders": [
+    "smart-digital/complete-seo-audit-tool",
+    "logiover/website-seo-audit-crawler",
+    "fayoussef/seo-geo-aeo-audit"
+   ]
+  },
+  {
    "niche": "domain whois",
-   "score": 63,
-   "totalUsersTop10": 4319,
-   "medianUsers": 272,
-   "provenActors": 1,
+   "score": 64,
+   "totalUsersTop10": 4892,
+   "medianUsers": 318,
+   "provenActors": 2,
    "smallActors": 0,
    "ppeShare": "9/10",
    "leaders": [
     "santamaria-automations/domain-whois-dns",
     "automation-lab/domain-availability-checker",
-    "bridgeworks/domain-checker"
-   ]
-  },
-  {
-   "niche": "seo audit",
-   "score": 61,
-   "totalUsersTop10": 2852,
-   "medianUsers": 147,
-   "provenActors": 2,
-   "smallActors": 0,
-   "ppeShare": "10/10",
-   "leaders": [
-    "smart-digital/complete-seo-audit-tool",
-    "logiover/website-seo-audit-crawler",
-    "autofacts/metadata-scraper"
+    "vortex_data/similarweb-scraper"
    ]
   },
   {
    "niche": "json csv converter",
-   "score": 57,
-   "totalUsersTop10": 180,
-   "medianUsers": 2,
+   "score": 62,
+   "totalUsersTop10": 454,
+   "medianUsers": 3,
    "provenActors": 0,
-   "smallActors": 9,
+   "smallActors": 8,
    "ppeShare": "9/10",
    "leaders": [
     "web.harvester/excel-to-csv",
@@ -147,7 +147,7 @@
    "rank": 1,
    "niche": "sitemap generator",
    "action": "content_and_existing_actor",
-   "why": "score 89/100, 6 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 82/100, 7 acteurs >=500 utilisateurs, 1 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   },
   {
    "rank": 2,
@@ -157,9 +157,9 @@
   },
   {
    "rank": 3,
-   "niche": "feed validator",
+   "niche": "schema markup",
    "action": "content_and_existing_actor",
-   "why": "score 75/100, 9 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 77/100, 1 acteurs >=500 utilisateurs, 5 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   }
  ]
 }
