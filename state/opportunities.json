@@ -1,13 +1,27 @@
 {
- "updated": "2026-12-25T18:19:03.965Z",
+ "updated": "2026-12-26T18:25:54.858Z",
  "opportunities": [
   {
-   "niche": "sitemap generator",
+   "niche": "price monitor",
    "score": 82,
-   "totalUsersTop10": 81423,
-   "medianUsers": 1304,
-   "provenActors": 7,
-   "smallActors": 1,
+   "totalUsersTop10": 9229,
+   "medianUsers": 500,
+   "provenActors": 5,
+   "smallActors": 3,
+   "ppeShare": "10/10",
+   "leaders": [
+    "usefulapi/shopify-products",
+    "zen-studio/aliexpress-scraper",
+    "memo23/shopee-scraper"
+   ]
+  },
+  {
+   "niche": "sitemap generator",
+   "score": 78,
+   "totalUsersTop10": 82998,
+   "medianUsers": 1307,
+   "provenActors": 8,
+   "smallActors": 0,
    "ppeShare": "9/10",
    "leaders": [
     "apify/screenshot-url",
@@ -16,24 +30,10 @@
    ]
   },
   {
-   "niche": "price monitor",
-   "score": 81,
-   "totalUsersTop10": 7444,
-   "medianUsers": 500,
-   "provenActors": 5,
-   "smallActors": 3,
-   "ppeShare": "10/10",
-   "leaders": [
-    "usefulapi/shopify-products",
-    "vaunted/iherb-scraper",
-    "vittuhy/google-travel-hotel-prices"
-   ]
-  },
-  {
    "niche": "schema markup",
    "score": 77,
-   "totalUsersTop10": 1602,
-   "medianUsers": 72,
+   "totalUsersTop10": 1603,
+   "medianUsers": 73,
    "provenActors": 1,
    "smallActors": 5,
    "ppeShare": "10/10",
@@ -46,8 +46,8 @@
   {
    "niche": "feed validator",
    "score": 75,
-   "totalUsersTop10": 29960,
-   "medianUsers": 1412,
+   "totalUsersTop10": 30065,
+   "medianUsers": 1417,
    "provenActors": 9,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -58,10 +58,24 @@
    ]
   },
   {
+   "niche": "broken link checker",
+   "score": 75,
+   "totalUsersTop10": 8985,
+   "medianUsers": 188,
+   "provenActors": 3,
+   "smallActors": 2,
+   "ppeShare": "10/10",
+   "leaders": [
+    "automation-lab/bulk-url-status-checker",
+    "khadinakbar/broken-link-checker",
+    "logiover/bulk-url-status-checker"
+   ]
+  },
+  {
    "niche": "email verifier",
    "score": 74,
-   "totalUsersTop10": 23167,
-   "medianUsers": 1173,
+   "totalUsersTop10": 23260,
+   "medianUsers": 1174,
    "provenActors": 8,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -72,24 +86,10 @@
    ]
   },
   {
-   "niche": "broken link checker",
-   "score": 74,
-   "totalUsersTop10": 8894,
-   "medianUsers": 187,
-   "provenActors": 3,
-   "smallActors": 2,
-   "ppeShare": "10/10",
-   "leaders": [
-    "khadinakbar/broken-link-checker",
-    "logiover/bulk-url-status-checker",
-    "parseforge/broken-link-checker"
-   ]
-  },
-  {
    "niche": "contact extractor",
    "score": 72,
-   "totalUsersTop10": 12630,
-   "medianUsers": 1050,
+   "totalUsersTop10": 12645,
+   "medianUsers": 1052,
    "provenActors": 6,
    "smallActors": 0,
    "ppeShare": "10/10",
@@ -102,8 +102,8 @@
   {
    "niche": "seo audit",
    "score": 65,
-   "totalUsersTop10": 2755,
-   "medianUsers": 147,
+   "totalUsersTop10": 2761,
+   "medianUsers": 150,
    "provenActors": 2,
    "smallActors": 1,
    "ppeShare": "10/10",
@@ -115,22 +115,22 @@
   },
   {
    "niche": "domain whois",
-   "score": 64,
-   "totalUsersTop10": 4892,
-   "medianUsers": 318,
-   "provenActors": 2,
+   "score": 63,
+   "totalUsersTop10": 4156,
+   "medianUsers": 251,
+   "provenActors": 1,
    "smallActors": 0,
    "ppeShare": "9/10",
    "leaders": [
     "santamaria-automations/domain-whois-dns",
     "automation-lab/domain-availability-checker",
-    "vortex_data/similarweb-scraper"
+    "bridgeworks/domain-checker"
    ]
   },
   {
    "niche": "json csv converter",
    "score": 62,
-   "totalUsersTop10": 454,
+   "totalUsersTop10": 455,
    "medianUsers": 3,
    "provenActors": 0,
    "smallActors": 8,
@@ -145,15 +145,15 @@
  "decisions": [
   {
    "rank": 1,
-   "niche": "sitemap generator",
+   "niche": "price monitor",
    "action": "content_and_existing_actor",
-   "why": "score 82/100, 7 acteurs >=500 utilisateurs, 1 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 82/100, 5 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   },
   {
    "rank": 2,
-   "niche": "price monitor",
+   "niche": "sitemap generator",
    "action": "content_and_existing_actor",
-   "why": "score 81/100, 5 acteurs >=500 utilisateurs, 3 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
+   "why": "score 78/100, 8 acteurs >=500 utilisateurs, 0 petits acteurs, cout 0 EUR, creation d'Actor bloquee (Apify POST /v2/acts renvoie 500)"
   },
   {
    "rank": 3,
