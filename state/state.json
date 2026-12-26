@@ -8,7 +8,7 @@
   }
  },
  "seenExternalUsers": 0,
- "runs": 25,
+ "runs": 26,
  "history": [
   {
    "ts": "2026-12-01T18:23:25.730Z",
@@ -159,10 +159,16 @@
    "ext": 0,
    "queue": 5,
    "best": "sitemap generator"
+  },
+  {
+   "ts": "2026-12-26T18:25:54.858Z",
+   "ext": 0,
+   "queue": 5,
+   "best": "price monitor"
   }
  ],
- "lastBest": "sitemap generator",
- "lastRun": "2026-12-25T18:19:03.965Z",
+ "lastBest": "price monitor",
+ "lastRun": "2026-12-26T18:25:54.858Z",
  "lastMetrics": {
   "externalUsers": 0,
   "queue": 5,
@@ -171,5 +177,7 @@
    "uniques": 1
   }
  },
- "wakeReasons": []
+ "wakeReasons": [
+  "Changement de meilleure niche: sitemap generator -> price monitor"
+ ]
 }
